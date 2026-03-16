@@ -272,7 +272,7 @@ Full case study: [Medium Article](https://medium.com/@potha1308/taming-the-gamed
 - 📝 Medium: [@potha1308](https://medium.com/@potha1308)
 - 💼 LinkedIn: [linkedin.com/in/potha-yekula](https://linkedin.com/in/potha-yekula)
 - 🐙 GitHub: [@potha1308](https://github.com/potha1308)
-- 📧 Email: potha.yekula@example.com
+- 📧 Email: potha.yekula@gmail.com
 
 **Other Projects**:
 - [Nike Membership Retention](https://github.com/potha1308/nike-membership-retention-case-study) - E-commerce UX redesign
